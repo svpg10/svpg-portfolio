@@ -10,7 +10,7 @@ import Screening from '../components/Screening';
 import TvRoom from '../components/TvRoom';
 import Programming from '../components/Programming';
 import Talkies from '../components/Talkies';
-import './fun.css';
+import Dressup from '../components/Dressup';import './fun.css';
 
 // the line, one word at a time: each slams in huge while the sentence builds underneath, and the tiger wakes
 function Roar({ said }: { said: number }) {
@@ -212,6 +212,7 @@ export default function Fun() {
               <svg className="halo two" viewBox="0 0 100 100" aria-hidden><polygon points={burst(14, 41, 31)} /></svg>
               <img src="/portrait/rest.webp" alt="Pranav" draggable={false} />
               <span className="date" aria-hidden>'04 12 25</span>
+              <Dressup />
             </div>
             {STICKERS.map((s, i) => (
               <svg key={i} viewBox="0 0 100 100" className={`sticker s${i}`} style={{ '--i': i } as CSSProperties} aria-hidden>
