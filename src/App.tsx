@@ -5,7 +5,6 @@ import Landing from './pages/Landing';
 import { tiger } from './tiger';
 import Jaws from './components/Jaws';
 import Wipe from './components/Wipe';
-import Intro from './components/Intro';
 
 const Pro = lazy(() => import('./pages/Pro'));
 const Fun = lazy(() => import('./pages/Fun'));
@@ -18,7 +17,6 @@ export default function App() {
   const route = useRoute();
   const reduced = useReducedMotion();
   const [shown, setShown] = useState(route);
-  const [intro, setIntro] = useState(true);
   const [busy, setBusy] = useState<'jaws' | 'dots' | null>(null);
   const clicked = useRef({ x: innerWidth / 2, y: innerHeight / 2 });
 
@@ -43,8 +41,6 @@ export default function App() {
     else if (base(route) === '/fun' || reduced) change();
     else setBusy(base(shown) === '/fun' && route === '/' ? 'jaws' : 'dots');
   }, [route]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  if (intro) return <Intro onDone={() => setIntro(false)} />;
 
   const Page = PAGES[base(shown)];
   return (
