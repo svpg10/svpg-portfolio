@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Pranav. Digital VLSI, RTL design, IC packaging.">
+  <style>
+    .name { font: 900 190px 'Arial Black', Arial, sans-serif; fill: #f3eee3; letter-spacing: -4px; }
+    .hi { font: italic 46px Georgia, serif; fill: #18181a; }
+    .line { font: 700 34px Consolas, Menlo, monospace; fill: #18181a; opacity: 0; animation: show 12s infinite; }
+    .l2 { animation-delay: 3s } .l3 { animation-delay: 6s } .l4 { animation-delay: 9s }
+    @keyframes show { 0% { opacity: 0; transform: translateY(14px) } 3%, 22% { opacity: 1; transform: none } 25%, 100% { opacity: 0 } }
+    .trace { fill: none; stroke: #18181a; stroke-width: 4; stroke-dasharray: 14 12; animation: run 1s linear infinite; }
+    @keyframes run { to { stroke-dashoffset: -26 } }
+    .pad { fill: #ffdd57; animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: .25 } }
+    @media (prefers-reduced-motion: reduce) { .line, .trace, .pad { animation: none } .l1 { opacity: 1 } }
+  </style>
+  <rect width="1200" height="360" rx="18" fill="#ff4433"/>
+  <path class="trace" d="M0 52H250l34 34h170M1200 300H960l-34-34H780M1200 72H1040l-44 44H900"/>
+  <circle class="pad" cx="454" cy="86" r="10"/><circle class="pad" cx="780" cy="266" r="10" style="animation-delay:.5s"/><circle class="pad" cx="900" cy="116" r="10" style="animation-delay:1s"/>
+  <text class="hi" x="62" y="96">hi, I'm</text>
+  <text class="name" x="52" y="250">PRANAV</text>
+  <text class="line l1" x="62" y="320">&gt; digital VLSI</text>
+  <text class="line l2" x="62" y="320">&gt; working toward RTL design</text>
+  <text class="line l3" x="62" y="320">&gt; curious about IC packaging</text>
+  <text class="line l4" x="62" y="320">&gt; builds for the web too</text>
+</svg>

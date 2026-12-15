@@ -1,0 +1,87 @@
+/* Windows XP, Luna blue */
+.xp { position:fixed; inset:0; z-index:50; overflow:hidden; font:400 12px/1.5 Tahoma,Verdana,sans-serif; color:#000; }
+.xp .wall { position:absolute; inset:0; width:100%; height:100%; }
+.xp :focus-visible { outline:2px dotted #ffb000; outline-offset:1px; }
+.xp .desktop { position:absolute; inset:8px auto 38px 8px; display:flex; flex-direction:column; flex-wrap:wrap; align-content:flex-start; gap:12px; z-index:1; }
+.xp .shortcut { display:grid; justify-items:center; gap:2px; width:76px; text-align:center; color:#fff; text-shadow:1px 1px 2px #000; }
+.xp button.shortcut:hover { background:#316ac566; outline:1px dotted #fff; }
+.xp .ic { display:inline-grid; place-items:center; flex:none; width:1.35em; height:1.35em; font-size:30px; font-style:normal; line-height:1; }
+.xp .ic.word { width:40px; height:40px; font:900 26px/1 'Times New Roman',serif; color:#fff; background:linear-gradient(135deg,#5b8ee6,#1c3f94); border-radius:4px; border:2px solid #fff; text-shadow:none; }
+
+.xp .layer { position:absolute; inset:0 0 34px; pointer-events:none; display:grid; place-items:center; }
+.xp .xwin { pointer-events:auto; display:flex; flex-direction:column; width:min(900px,calc(100% - 190px)); max-height:96%; background:#ece9d8; border:3px solid #0855dd; border-top:0; border-radius:8px 8px 0 0; box-shadow:4px 8px 24px #0008; }
+.xp .xwin[hidden] { display:none; }
+.xp .xwin.big { width:100%; height:100%; max-height:100%; border-radius:0; }
+.xp .xbar { display:flex; align-items:center; gap:6px; flex:none; padding:4px 3px 4px 6px; border-radius:6px 6px 0 0; color:#fff; font:700 13px/22px 'Trebuchet MS',Tahoma,sans-serif; text-shadow:1px 1px 1px #0a1c7a; background:linear-gradient(#0997ff,#0053ee 9%,#0050ee 40%,#06f 88%,#0050ee); cursor:move; touch-action:none; user-select:none; }
+.xp .xbar .ic { font-size:14px; } .xp .xbar .ic.word { width:18px; height:18px; font-size:13px; border-width:1px; }
+.xp .xbar > span { flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.xp .xbar button { width:22px; height:22px; flex:none; border:1px solid #fff; border-radius:4px; color:#fff; font:700 14px/1 Tahoma,sans-serif; background:radial-gradient(circle at 35% 30%,#7aa7ff,#2253c9); cursor:pointer; }
+.xp .xbar .shut { background:radial-gradient(circle at 35% 30%,#f7a58c,#c42c0e); }
+.xp .menubar { display:flex; flex-wrap:wrap; gap:0 12px; padding:2px 8px; border-bottom:1px solid #d6d2c2; }
+.xp .toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:2px; padding:2px 4px; background:linear-gradient(#fbfbf8,#d9d6c6); border-bottom:1px solid #c5c2b2; }
+.xp .tb { display:grid; place-items:center; min-width:23px; height:22px; font-size:13px; }
+.xp .tb.red { font-weight:700; border-bottom:4px solid #d00; }
+.xp .drop { height:20px; padding:0 18px 0 6px; background:#fff linear-gradient(45deg,transparent 50%,#000 50%) right 8px center/4px 4px no-repeat; border:1px solid #7f9db9; }
+.xp .drop.wide { width:140px; }
+.xp .wordbody { display:flex; min-height:0; flex:1; }
+.xp .docarea { flex:1; min-width:0; display:flex; flex-direction:column; background:#8f9cb6; }
+.xp .ruler { height:18px; flex:none; margin:0 18px; background:repeating-linear-gradient(90deg,#444 0 1px,transparent 1px 12px) 0 100%/100% 35% no-repeat,#fff; border:1px solid #888; }
+.xp .paper { flex:1; height:min(44vh,420px); min-height:8rem; overflow-y:auto; margin:8px 18px 0; padding:clamp(16px,4vw,48px); background:#fff; border:1px solid #000; font:400 17px/1.6 'Times New Roman',serif; white-space:pre-wrap; overflow-wrap:anywhere; user-select:text; }
+.xp .paper p { margin:0 0 14px; } .xp .paper .you { font-weight:700; color:#003399; margin-bottom:2px; }
+.xp .caret { display:inline-block; width:1px; height:1.1em; margin-left:2px; vertical-align:text-bottom; background:#000; animation:xcaret 1s steps(1) infinite; }
+@keyframes xcaret { 50% { opacity:0; } }
+.xp .pane { width:168px; flex:none; overflow-y:auto; display:flex; flex-direction:column; align-items:flex-start; gap:4px; padding:8px 10px; background:linear-gradient(#7ba2e7,#6375d6); }
+.xp .pane h4 { align-self:stretch; font-weight:700; color:#fff; padding-bottom:4px; border-bottom:1px solid #fff6; }
+.xp .pane button { align-self:stretch; text-align:left; padding:3px 8px; background:#d6dff7; color:#215dc6; border-radius:3px; }
+.xp .pane button:hover { text-decoration:underline; background:#fff; }
+.xp .ask { display:flex; flex:none; gap:6px; padding:6px; }
+.xp .ask input { flex:1; min-width:0; padding:0 8px; font:400 14px/28px 'Courier New',monospace; border:1px solid #7f9db9; background:#fff; }
+.xp .xb { min-height:28px; padding:0 14px; background:linear-gradient(#fff,#ecebe5 80%,#d6d0c5); border:1px solid #003c74; border-radius:3px; }
+.xp .xb:hover { box-shadow:inset 0 0 0 2px #ffc73c; }
+.xp .statusbar { display:flex; flex:none; gap:2px; padding:2px 4px; border-top:1px solid #c5c2b2; white-space:nowrap; overflow:hidden; }
+.xp .statusbar span { padding:0 8px; border:1px solid; border-color:#aca899 #fff #fff #aca899; } .xp .statusbar span:first-child { flex:1; overflow:hidden; }
+
+.xp .easel { display:flex; min-height:0; flex:1; }
+.xp .toolbox { display:grid; grid-template-columns:repeat(2,26px); align-content:start; gap:1px; padding:4px; }
+.xp .toolbox button { width:26px; height:26px; border:1px solid transparent; font-size:14px; line-height:1; }
+.xp .toolbox button:not(:disabled):hover { border-color:#316ac5; background:#c1d2ee; }
+.xp .toolbox button[aria-pressed=true] { background:#fff; border-color:#316ac5; box-shadow:inset 1px 1px 3px #0005; }
+.xp .toolbox button:disabled { opacity:.35; }
+.xp .sheetarea { flex:1; min-width:0; overflow:auto; padding:4px; background:#808080; height:min(56vh,490px); }
+.xp .big .sheetarea, .xp .big .paper { height:auto; }
+.xp .sheetarea canvas { display:block; max-width:100%; max-height:100%; background:#fff; touch-action:none; cursor:crosshair; }
+.xp .palette { display:flex; align-items:center; gap:8px; flex:none; padding:4px 8px; }
+.xp .palette .current { width:30px; height:30px; flex:none; border:2px inset #fff; }
+.xp .palette > div { display:grid; grid-template-columns:repeat(14,minmax(0,18px)); gap:2px; flex:1; }
+.xp .palette > div button { aspect-ratio:1; width:100%; border:1px solid; border-color:#555 #fff #fff #555; }
+.xp .palette > div button[aria-pressed=true] { outline:2px solid #000; }
+
+.xp .startmenu { position:absolute; left:0; bottom:34px; z-index:6; width:240px; background:#fff; border:2px solid #0855dd; border-radius:8px 8px 0 0; box-shadow:4px 0 20px #0007; overflow:hidden; }
+.xp .startmenu header { display:flex; align-items:center; gap:10px; padding:8px; color:#fff; font:700 15px/1 Tahoma,sans-serif; background:linear-gradient(#1868ce,#0e59c8); border-bottom:2px solid #e8a02c; }
+.xp .startmenu header img { width:46px; height:46px; object-fit:cover; object-position:top; background:#cde; border:2px solid #fff; border-radius:4px; }
+.xp .startmenu > div { display:grid; padding:4px; }
+.xp .startmenu > div > * { display:flex; align-items:center; gap:10px; padding:6px 8px; font-weight:700; }
+.xp .startmenu > div > *:hover { background:#316ac5; color:#fff; }
+.xp .startmenu .ic { font-size:22px; } .xp .startmenu .ic.word { width:30px; height:30px; font-size:19px; }
+.xp .startmenu footer { display:flex; justify-content:flex-end; padding:8px; background:linear-gradient(#4282d6,#1868ce); }
+.xp .startmenu footer button { display:flex; align-items:center; gap:6px; color:#fff; } .xp .startmenu footer i { display:grid; place-items:center; width:24px; height:24px; font-style:normal; background:#d8412f; border:1px solid #fff; border-radius:4px; }
+
+.xp .xtask { position:absolute; inset:auto 0 0; z-index:7; display:flex; align-items:center; gap:4px; height:34px; background:linear-gradient(#245edb,#3f8cf3 9%,#245edb 18%,#245edb 92%,#1941a5); }
+.xp .startbtn { display:flex; align-items:center; gap:5px; height:100%; padding:0 18px 2px 10px; color:#fff; font:italic 700 18px/1 'Trebuchet MS',Tahoma,sans-serif; text-shadow:1px 1px 2px #0007; border-radius:0 12px 12px 0; background:linear-gradient(#5eac56,#3c9b38 12%,#3a9a36 75%,#2b7a28); box-shadow:2px 0 4px #0006; }
+.xp .startbtn:hover { filter:brightness(1.1); } .xp .startbtn svg { width:20px; height:20px; }
+.xp .taskbtn { display:flex; align-items:center; gap:6px; min-width:0; flex:0 1 170px; height:26px; padding:0 8px; color:#fff; border-radius:3px; background:#3c81f3; box-shadow:inset 0 1px 1px #fff6,0 1px 2px #0006; }
+.xp .taskbtn[aria-pressed=true] { background:#1e52b7; box-shadow:inset 1px 1px 3px #000a; }
+.xp .taskbtn span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.xp .taskbtn .ic { font-size:14px; } .xp .taskbtn .ic.word { width:18px; height:18px; font-size:13px; border-width:1px; }
+.xp time { margin-left:auto; align-self:stretch; display:flex; align-items:center; padding:0 12px; color:#fff; white-space:nowrap; background:linear-gradient(#0c59b9,#18a7ea 10%,#0f8de0 85%,#0a6bc0); border-left:1px solid #1042af; }
+
+@media (max-width:899px) {
+  .xp .desktop { inset:8px 8px auto; flex-direction:row; height:auto; }
+  .xp .layer { inset:88px 0 34px; }
+  .xp .xwin { width:100%; }
+  .xp .xwin.big { height:100%; }
+  .xp .desktop .shortcut:not(button) { display:none; }
+  .xp .pane { width:96px; padding:6px; }
+  .xp .paper { margin-inline:6px; padding:12px; } .xp .ruler { margin-inline:6px; }
+  .xp .toolbar:first-of-type, .xp .max { display:none; }
+}

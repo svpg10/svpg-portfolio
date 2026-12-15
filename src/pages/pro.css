@@ -1,0 +1,24 @@
+.pro { --bg:#222224; --ink:#ecebe6; --led:#ff4433; --paper:#f3eee3; --lime:#d9ef4a; --dark:#18181a;
+  background:var(--bg); color:var(--ink); font-family:Archivo,sans-serif; min-height:100vh; }
+.pro :focus-visible { outline:3px solid var(--led); outline-offset:3px; }
+.pro .huge { font-stretch:66%; font-weight:900; line-height:.86; text-transform:uppercase; letter-spacing:-.005em; }
+.pro .mono { font-family:'JetBrains Mono',monospace; }
+.pro .pix { font-family:'Pixelify Sans',monospace; }
+.pro .hand { font-family:Caveat,cursive; }
+/* a solid highlight, so a drag over any colour of section is obvious */
+.pro ::selection { background:#18181a; color:#fff; text-shadow:none; }
+/* the editor: a ruled grid behind the hero and the line numbers down its edge */
+.pro .grid-bg { background-image:repeating-linear-gradient(0deg,transparent 0 27px,rgba(255,255,255,.055) 27px 28px),repeating-linear-gradient(90deg,transparent 0 219px,rgba(255,255,255,.055) 219px 220px); }
+.pro .gutter { position:absolute; inset:0 auto 0 0; width:44px; overflow:hidden; border-right:1px solid rgba(255,255,255,.12); color:rgba(255,255,255,.3); font:11px/28px 'JetBrains Mono',monospace; text-align:right; padding-right:8px; white-space:pre; user-select:none; }
+/* scrapbook paper */
+.pro .paper { background-color:var(--paper); color:var(--dark); background-image:linear-gradient(rgba(40,60,120,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(40,60,120,.09) 1px,transparent 1px); background-size:26px 26px; }
+.pro .strip { overflow:hidden; white-space:nowrap; }
+.pro .strip > div { display:inline-block; animation:pro-run 26s linear infinite; }
+.pro .strip.back > div { animation-direction:reverse; }
+.pro .extrude { text-shadow:1px 1px 0 var(--dark),2px 2px 0 var(--dark),3px 3px 0 var(--dark),4px 4px 0 var(--dark),5px 5px 0 var(--dark),6px 6px 0 var(--dark),7px 7px 0 var(--dark),8px 8px 0 var(--dark),9px 9px 0 var(--dark),10px 10px 0 var(--dark); }
+/* a loading bar that never fills: the block just keeps running */
+.pro .loading { height:14px; border:2px solid var(--ink); padding:2px; overflow:hidden; }
+.pro .loading span { display:block; height:100%; width:38%; background:repeating-linear-gradient(90deg,var(--led) 0 8px,transparent 8px 11px); animation:pro-load 2.4s steps(24) infinite alternate; }
+@keyframes pro-load { to { transform:translateX(163%); } }
+@keyframes pro-run { to { transform:translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .pro .strip > div, .pro .loading span { animation:none; } }
